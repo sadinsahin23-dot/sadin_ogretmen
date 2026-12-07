@@ -1,0 +1,6 @@
+{
+  "name": "Öğretmen Masası",
+  "description": "Öğrenci takip bağlantıları ve yapay zeka destekli ders görselleri arşivi için öğretmen çalışma alanı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
